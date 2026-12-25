@@ -4,7 +4,7 @@ London Tube journey planner + all-lines challenge solver, with a year slider (18
 
 ## Commands
 
-- **Run:** `systemctl --user start tube-sim` (not enabled at login; toggle from the waybar services panel) or `./.venv/bin/python app.py` → http://127.0.0.1:5080 (**5000 belongs to piper-tts**).
+- **Run:** `systemctl --user start tube-sim` (not enabled at login; toggle from the services panel) or `./.venv/bin/python app.py` → http://127.0.0.1:5080 (**5000 belongs to piper-tts**).
 - **Refresh TfL data:** `./.venv/bin/python fetch_data.py` (rewrites `data/tfl_snapshot.json`; keyless API).
 - **No test suite.** Sanity-check with `/api/route?from=&to=[&date=YYYY-MM-DD]` and `POST /api/challenge/solve`; run `./.venv/bin/python check_year_routes.py` after touching `graph.py`, `app.py` routing, or the history data.
 - A stale dev server holding 5080 serves 404 for static files if its worktree was deleted — `ss -ltnp | grep 5080` before debugging.
